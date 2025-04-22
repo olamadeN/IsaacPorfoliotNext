@@ -1,168 +1,318 @@
-.page {
-  --gray-rgb: 0, 0, 0;
-  --gray-alpha-200: rgba(var(--gray-rgb), 0.08);
-  --gray-alpha-100: rgba(var(--gray-rgb), 0.05);
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-
-  display: grid;
-  grid-template-rows: 20px 1fr 20px;
-  align-items: center;
-  justify-items: center;
-  min-height: 100svh;
-  padding: 80px;
-  gap: 64px;
-  font-family: var(--font-geist-sans);
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Variable.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
 }
 
-@media (prefers-color-scheme: dark) {
-  .page {
-    --gray-rgb: 255, 255, 255;
-    --gray-alpha-200: rgba(var(--gray-rgb), 0.145);
-    --gray-alpha-100: rgba(var(--gray-rgb), 0.06);
-
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-  }
+.container{
+  width: 80%;
+  margin: 40px auto;
+  height: fit-content;
 }
-
-.main {
+.containerPack{
+  margin-top: 80px;
+}
+.h1{
+  font-size: 3.8125rem;
+  color: rgb(38,38,38);
+  line-height: 3.6rem;
+  font-weight: 400;
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  grid-row-start: 2;
 }
-
-.main ol {
-  font-family: var(--font-geist-mono);
-  padding-left: 0;
-  margin: 0;
-  font-size: 14px;
-  line-height: 24px;
-  letter-spacing: -0.01em;
-  list-style-position: inside;
+.h2{
+  color: rgb(112, 112, 112);
+  white-space: pre-wrap;
+  word-break: break-word;
+  word-wrap: break-word;
+  font-size: 23px;
+  font-weight: 400;
+  margin-top: 15px;
+  width: 34%;
 }
-
-.main li:not(:last-of-type) {
-  margin-bottom: 8px;
-}
-
-.main code {
-  font-family: inherit;
-  background: var(--gray-alpha-100);
-  padding: 2px 4px;
-  border-radius: 4px;
-  font-weight: 600;
-}
-
-.ctas {
-  display: flex;
-  gap: 16px;
-}
-
-.ctas a {
-  appearance: none;
-  border-radius: 128px;
-  height: 48px;
-  padding: 0 20px;
-  border: none;
-  border: 1px solid transparent;
-  transition:
-    background 0.2s,
-    color 0.2s,
-    border-color 0.2s;
+.button{
+  background: rgb(255, 255, 255);
+  width: fit-content;
+  padding: 4px 11px;
+  border-radius: 1rem;
   cursor: pointer;
+  font-weight: 466;
+}
+.subHeading{
+  font-size: 2.75rem;
+  font-weight: 400;
+  color: rgb(0, 0, 0);
+  margin: 10px 0 20px 0;
+}
+.benefitsPack{
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 16px;
-  line-height: 20px;
+  gap: 1%;
+}
+.benefitIcon{
+  width: 2rem;
+  height: 40px;
+  padding: 0;
+  margin: 0;
+  color: #000;
+}
+.benefitCardTitle{
+  font-weight:700;
+  font-size: 1.32rem;
+  margin: 5px 0 15px 0;
+  color: #000;
+}
+.benefitCardBody{
+  color: rgb(125, 125, 125);
   font-weight: 500;
 }
-
-a.primary {
-  background: var(--foreground);
-  color: var(--background);
-  gap: 8px;
+.headerSpan{
+  display: block;
+  width: fit-content;
 }
 
-a.secondary {
-  border-color: var(--gray-alpha-200);
-  min-width: 158px;
+.StatSubHeading{
+  font-family: 'Satoshi', sans-serif;
+  font-size: 2.5675rem;
+  line-height: 2.5rem;
+  font-weight: 500;
+  width: 69%;
+/*   color: rgb(77, 77, 77); */
+  margin-top: 120px;
+  margin-bottom: 20px;
 }
-
-.footer {
-  grid-row-start: 3;
+.word {
+  transition: color 80ms ease-in;
+  color: #4D4D4D34;
+}
+.word.active {
+  color: #4D4D4D;
+}
+.StatGrid{
+  width: 90%;
   display: flex;
-  gap: 24px;
+  justify-content: space-between;
+  gap:1fr;
+}
+.StatpackDigit{
+  font-size: 7.905rem;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+.Statpacktopic{
+  margin-top: -22px;
+  padding: 0;
+  color: #4D4D4D;
+  font-weight: 500;
+  font-size:1.1rem;
+  font-family: "Albert Sans", sans-serif;
 }
 
-.footer a {
+
+
+.competencies{
+  margin-top: 95px;
   display: flex;
+  justify-content: space-between;
+}
+.competenciesLeft{
+  font-size: 1.9625rem;
+  font-weight: 500;
+  color: rgb(33,33,33);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.competenciesRight{
+  background:rgb(204,252,4);
+  width: 35%;
+  border-radius: 1rem;
+  padding: 2.5%;
+}
+.competenciesRightTitle{
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.75rem;
+  align-content: center;
+  font-family: "Albert Sans", sans-serif;
+  margin-bottom: 30px;
+}
+.competenciesIcon {
+ height: 27px;
+ width: 27px;
+}
+.competenciesRightItems{
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: rgb(33,33,33);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.approachContainer{
+  width: 100%;
+  background:#fafafa;
+  border-radius: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: .5rem;
+  height: min-content;
+  margin-top: 40px;
+  padding: .5rem;
+}
+.approachPack{
+  padding: 1.5rem;
+  background-color: rgb(222, 222, 222);
+  border-radius: 1.0625rem;
+  transition: ease-in-out;
+  transition-duration: 170ms;
+}
+.approachPack:hover{
+  background-color: rgb(240, 240, 240);
+}
+.approachPackIcon{
+  width: 2rem;
+  height: 40px;
+  padding: 0;
+  margin: 0;
+
+}
+.approachPackTitle{
+  font-weight:700;
+  font-size: 1.125rem;
+  margin: 5px 0 15px 0;
+  cursor: default;
+
+}
+.approachPackBody{
+/*   color: rgb(41, 41, 41); */
+  cursor: default;
+}
+.gridDouble{
+  grid-column: span 2;
+  background-color: rgb(71, 71, 71);
+  color: rgb(255, 255, 255);
+}
+.gridDouble:hover{
+  background-color: rgb(46, 46, 46);
+}
+
+
+.founderContainer{
+  display: flex;
+/*   grid-template-columns: 1.3fr 1fr; */
+/*   display: grid;
+  grid-template-columns: 1.3fr 1fr; */
+  gap: 8%;
+  justify-content: space-between;
+  /* overflow: hidden; */
+}
+.founderContainer div{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: rgb(0, 0, 0, 0.6);
+  margin-top:20px ;
+}
+.founderImage{
+  margin-top: -110px;
+}
+
+.founderEducationContainer{
+  margin-top: 50px;
+}
+.eduTitle{
+  font-size: 1.8rem;
+  margin: 10px 0 5px 0;
+}
+.eduPack{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 0.5%;
+  height: 100px;
+  border-bottom: solid 1.5px rgb(209, 208, 208);
+  margin-top: 10px;
+}
+.eduPack div{
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+.eduDegree{
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 21px;
+}
+.eduInstitution{
+  color: #4D4D4D;
+  font-weight: 600;
+  margin-inline-start: 0;
+  margin-top: 8px;
+}
+.eduArea{
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4D4D4D;
+}
+.eduDate{
+  display: flex;
+  width: 100%;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight:700;
+  color: #4D4D4D;
 }
 
-.footer img {
-  flex-shrink: 0;
+/*Partners*/
+.subHeading2{
+  margin-top: -10px;
+  font-size: 1.125rem;
+  color: rgb(110, 110, 110);
+  font-weight: 500;
+  line-height: 1.3em;
+
+}
+.partnersPack{
+  display: flex;
+  object-fit: cover;
+  width: auto;
+  gap: 10%;
+  padding: 1%;
+  border: dashed 2px  rgb(201, 201, 201);
+  border-radius: 1rem;
+  margin-top: 30px;
+  background: rgb(223, 218, 218);
+}
+.tooltipContainer {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
-  }
-
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
-  }
-
-  .footer a:hover {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
+.tooltipText {
+  visibility: hidden;
+  background-color: white;
+  border-radius: 2rem;
+  text-align: center;
+  padding: 5px 10px;
+  position: absolute;
+  bottom: -50%; /* Position above the element */
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
 }
 
-@media (max-width: 600px) {
-  .page {
-    padding: 32px;
-    padding-bottom: 80px;
-  }
-
-  .main {
-    align-items: center;
-  }
-
-  .main ol {
-    text-align: center;
-  }
-
-  .ctas {
-    flex-direction: column;
-  }
-
-  .ctas a {
-    font-size: 14px;
-    height: 40px;
-    padding: 0 16px;
-  }
-
-  a.secondary {
-    min-width: auto;
-  }
-
-  .footer {
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
+.tooltipContainer:hover .tooltipText {
+  visibility: visible;
+  opacity: 1;
 }
