@@ -11,11 +11,21 @@
   margin: 40px auto;
   height: fit-content;
 }
+.logo{
+  font-family: 'Satoshi', sans-serif;
+  font-size: 2rem;
+  line-height: 2.5rem;
+  font-weight: 500;
+  width: max-content;
+  margin-bottom: 60px;
+
+}
+
 .containerPack{
   margin-top: 80px;
 }
 .h1{
-  font-size: 3.8125rem;
+  font-size: 4rem;
   color: rgb(38,38,38);
   line-height: 3.6rem;
   font-weight: 400;
@@ -32,13 +42,37 @@
   margin-top: 15px;
   width: 34%;
 }
-.button{
+.btnPack{
+  display: flex;
+  flex-direction: row !important;
+  width: 100%;
+  color: aqua;
+}
+.btnPack span:last-child{
   background: rgb(255, 255, 255);
+  color: #000;
+}
+
+.button{
+  background: rgb(0, 0, 0);
   width: fit-content;
-  padding: 4px 11px;
-  border-radius: 1rem;
+  padding: 11px 20px;
+  border-radius: 2rem;
   cursor: pointer;
+  color: rgb(255, 255, 255);
   font-weight: 466;
+  font-size: 1.085rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all ease-in 350ms;
+}
+.btnPack span:hover{
+  background: rgb(125, 125, 125);
+}
+.btnPack span:last-child:hover{
+  background: #000;
+  color: rgb(225, 225, 225);
 }
 .subHeading{
   font-size: 2.75rem;
@@ -46,6 +80,12 @@
   color: rgb(0, 0, 0);
   margin: 10px 0 20px 0;
 }
+
+
+.carouselMainContainer{
+  margin-top: 100px;
+}
+
 .benefitsPack{
   display: flex;
   gap: 1%;

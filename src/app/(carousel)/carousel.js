@@ -10,13 +10,13 @@ const Carousel = () => {
   const settings = {
     dots: false,
     infinite: true,
-    speed: 500,
+    speed: 9500,
     slidesToShow: 2,
     slidesToScroll: 1,
     centerMode: true,
     centerPadding: "50px",
     autoplay: true,
-    autoplaySpeed: 3000,
+    autoplaySpeed: 300,
     swipe: true,
     swipeToSlide: true,
   };

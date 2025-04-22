@@ -10,7 +10,8 @@ import { GrLineChart } from "react-icons/gr";
 import { VscPinnedDirty } from "react-icons/vsc";
 import { BsAsterisk } from "react-icons/bs";
 import { HiMiniSquares2X2 } from "react-icons/hi2";
-import { FaPeopleCarryBox } from "react-icons/fa6";
+import { FaBehance } from "react-icons/fa";
+import { HiDownload } from "react-icons/hi";
 /* import { FaPersonDigging } from "react-icons/fa6"; */
 import { PiMicroscopeBold } from "react-icons/pi";
 import { RiListIndefinite } from "react-icons/ri";
@@ -62,6 +63,8 @@ export default function Home() {
   return (
     <div>
       <header className={styles.container}>
+        <p className={styles.logo}>Isaac Kayode</p>
+
         <motion.h1 
           className={styles.h1}
           initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }} // Start fully hidden
@@ -78,10 +81,11 @@ export default function Home() {
           We design websites and apps that shape the future of your business.
         </h2>
         <br/>
-        <div className={styles.button}>Let&apos;s talk</div>
+        <div className={styles.button}> I design solutions that drive business growth</div>
       </header>
       <main>
         <motion.div 
+          className={styles.carouselMainContainer}
           initial={{ x: "100%", opacity: 0 }} 
           whileInView={{ x: 0, opacity: 1 }}
           transition={{type: "easeOut", stiffness: 100, damping: 15, duration: 1.2 }}
@@ -233,6 +237,10 @@ export default function Home() {
               <p>With a First Class Bachelor of Technology, honours in Computer Science, I have spent over six years mastering the art of design.</p>
               <p>Three years ago, I discovered that one of design&apos;s key impact area lies in driving business growth and enabling startups to thrive.</p>
               <p>Since then, I have focused on leveraging design as a strategic tool to create meaningful business growth and outcomes. Currently, I serve as the Lead Product Designer at the Government House, Abia State, Nigeria, where I continue to innovate, solve problems, enhance efficiency and inspire through design.</p>
+              <div className={styles.btnPack}>
+                <span className={styles.button}><HiDownload /> Download CV</span>
+                <span className={styles.button}>Behance <FaBehance /></span>
+              </div>
             </div>
             <Image className={styles.founderImage} alt="founder Image" src={isaac} width={400} height={500}  />
           </div>

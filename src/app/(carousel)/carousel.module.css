@@ -24,6 +24,7 @@
   border-radius: 10px;
   object-fit: cover;
   height: 351px;
+  aspect-ratio: 16px/9px;
   border: solid 5px #ccc9c9;
 }
 
