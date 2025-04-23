@@ -324,9 +324,21 @@
 }
 .tooltipContainer {
   position: relative;
-  display: inline-block;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
   cursor: pointer;
 }
+/* 
+.tooltipContainer {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+} */
+
 
 .tooltipText {
   visibility: hidden;
@@ -527,13 +539,13 @@
 @media (max-width: 576px) {
   .competenciesLeft {
     font-size: clamp(1rem, 1vw, 1.25rem);
-    }
+  }
   
   .competenciesRightItems {
     font-size: clamp(0.751rem, 1vw, 1rem);
-    }
+  }
 
-      /*Founder*/
+  /*Founder*/
   .founderContainer {
     gap: 3%;
   }
@@ -543,5 +555,59 @@
   }
   .founderImage {
    display: none;
+  }
+}
+
+@media (max-width: 489px) {
+
+/*Competences*/
+.competencies {
+  margin-top: 4.5rem;
+  }
+
+  .competenciesRightTitle {
+  font-size: clamp(1.5rem, 5vw, 1.8rem);
+  margin-bottom: 0.85rem;
+  }
+  .competenciesIcon {
+  height: 1.188rem;
+  width: 1.188rem;
+  }
+  .competenciesRight {
+    margin-top: -15px;
+    width: 40%;
+  }
+  .competenciesRightItems {
+    margin-top: -7px;
+  font-size: clamp(0.825rem, 2vw, 1.125rem);
+  }
+
+
+  .eduPack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding-bottom: 3px;
+  }
+  .eduPack div {
+    width: 100%;
+  }
+  .eduDegree {
+    font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+    line-height: 1.1rem;
+  }
+  .eduInstitution {
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    margin-top: 0.2rem;
+  }
+  .eduArea {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+  }
+  .eduDate {
+    width: 100%;
+    align-items: center;
+    justify-content: left;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
   }
 }

@@ -95,13 +95,7 @@ export default function Home() {
           <Carousel />
         </motion.div>
         {/* BENEFITS SECTION */}
-        <motion.div 
-          className={`${styles.container} ${styles.containerPack}`}
-          ref={ref}
-          initial={{ opacity: 0, y: 50 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-        >
+        <div className={`${styles.container} ${styles.containerPack}`}>
           <h3 className={styles.subHeading}>Benefits</h3>
           <div className={styles.benefitsPack}>
             <div className={styles.benefitsCard}>              
@@ -125,7 +119,8 @@ export default function Home() {
               <p className={styles.benefitCardBody}>Access a range of web services at a fixed price, making it easier to budget and control expenses.</p>             
             </div>
           </div>
-        </motion.div>
+        </div>
+          
         {/* STATS SECTION */}
         <div className={styles.container}>
           <div className={styles.StatSubHeading}>
@@ -189,13 +184,7 @@ export default function Home() {
           </div>          
         </div>
         {/* PROCESS SECTION */}
-        <motion.div 
-          className={`${styles.container} ${styles.containerPack}`}
-          ref={ref}
-          initial={{ opacity: 0, y: 50 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-        >
+        <div className={`${styles.container} ${styles.containerPack}`}>
           <h3 className={styles.subHeading}>Process</h3>
           <div className={styles.approachContainer}>
             <div className={styles.approachPack}>
@@ -224,7 +213,7 @@ export default function Home() {
               <p className={styles.approachPackBody}>Every great design starts with understanding. I dive deep into your goals, challenges, and target audience to uncover the core of your business needs. Thorough research, data analysis, and stakeholder collaboration ensures that the design aligns with your growth objectives.</p>
             </div>
           </div>
-        </motion.div>
+        </div>          
         {/* FOUNDER SECTION */}
         <motion.div 
           className={`${styles.container} ${styles.containerPack}`}
@@ -309,7 +298,7 @@ export default function Home() {
           <div className={styles.partnersPack}>
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/1.png' width={50} height={50} alt="partner" />
-              <span class={styles.tooltipText}>Government of Anambra</span>
+              <span class={styles.tooltipText}>Abia State Government</span>
             </div> 
             <div class={styles.tooltipContainer}>
                <Image src='/images/partner/2.png' width={50} height={50} alt="partner" />
@@ -322,7 +311,7 @@ export default function Home() {
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/5.png' width={100} height={50} alt="partner" />
               <span class={styles.tooltipText}>Nester Verify</span>
-            </div> 
+            </div>
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/8.png' width={50} height={50} alt="partner" />
               <span class={styles.tooltipText}>UsenVoice Tv</span>

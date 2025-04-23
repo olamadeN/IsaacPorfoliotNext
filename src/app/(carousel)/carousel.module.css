@@ -130,3 +130,20 @@
     margin-top: 8px;
   }
 }
+
+@media (max-width: 480px) {
+  .slide img {
+    height: 160px;
+  }
+  .overlayTxt div p:first-child {
+    font-size: 0.90rem;
+  }
+
+  .overlayTxt div p:last-child {
+    font-size: 0.75rem;
+  }
+
+  .overlayTxt .overlayBtn {
+    font-size: 0.55rem;
+  }
+}
