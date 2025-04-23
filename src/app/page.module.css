@@ -6,121 +6,119 @@
   font-style: normal;
 }
 
-.container{
+.container {
   width: 80%;
-  margin: 40px auto;
+  margin: 2.5rem auto;
   height: fit-content;
 }
-.logo{
+.logo {
   font-family: 'Satoshi', sans-serif;
-  font-size: 2rem;
-  line-height: 2.5rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  line-height: clamp(2rem, 3vw, 2.5rem);
   font-weight: 500;
   width: max-content;
-  margin-bottom: 60px;
-
+  margin-bottom: 3.75rem;
 }
 
-.containerPack{
-  margin-top: 80px;
+.containerPack {
+  margin-top: 5rem;
 }
-.h1{
-  font-size: 4rem;
-  color: rgb(38,38,38);
-  line-height: 3.6rem;
+.h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: rgb(38, 38, 38);
+  line-height: clamp(2.5rem, 4vw, 3.6rem);
   font-weight: 400;
   display: flex;
   flex-direction: column;
 }
-.h2{
+.h2 {
   color: rgb(112, 112, 112);
   white-space: pre-wrap;
   word-break: break-word;
   word-wrap: break-word;
-  font-size: 23px;
+  font-size: clamp(1rem, 2vw, 1.438rem);
   font-weight: 400;
-  margin-top: 15px;
-  width: 34%;
+  margin-top: 0.938rem;
+  width: auto;
 }
-.btnPack{
+.btnPack {
   display: flex;
   flex-direction: row !important;
   width: 100%;
   color: aqua;
 }
-.btnPack span:last-child{
+.btnPack span:last-child {
   background: rgb(255, 255, 255);
   color: #000;
 }
 
-.button{
+.button {
   background: rgb(0, 0, 0);
   width: fit-content;
-  padding: 11px 20px;
+  padding: 0.688rem 1.25rem;
   border-radius: 2rem;
   cursor: pointer;
   color: rgb(255, 255, 255);
   font-weight: 466;
-  font-size: 1.085rem;
+  font-size: clamp(0.95rem, 1.5vw, 1.085rem);
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.625rem;
   transition: all ease-in 350ms;
 }
-.btnPack span:hover{
+.btnPack span:hover {
   background: rgb(125, 125, 125);
 }
-.btnPack span:last-child:hover{
+.btnPack span:last-child:hover {
   background: #000;
   color: rgb(225, 225, 225);
 }
-.subHeading{
-  font-size: 2.75rem;
+.subHeading {
+  font-size: clamp(2rem, 5vw, 2.75rem);
   font-weight: 400;
   color: rgb(0, 0, 0);
-  margin: 10px 0 20px 0;
+  margin: 0.625rem 0 1.25rem 0;
 }
 
-
-.carouselMainContainer{
-  margin-top: 100px;
+.carouselMainContainer {
+  margin-top: 6.25rem;
 }
 
-.benefitsPack{
+/* Benefits section */
+.benefitsPack {
   display: flex;
   gap: 1%;
 }
-.benefitIcon{
+.benefitIcon {
   width: 2rem;
-  height: 40px;
+  height: 2.5rem;
   padding: 0;
   margin: 0;
   color: #000;
 }
-.benefitCardTitle{
-  font-weight:700;
-  font-size: 1.32rem;
-  margin: 5px 0 15px 0;
+.benefitCardTitle {
+  font-weight: 700;
+  font-size: clamp(1rem, 1.8vw, 1.32rem);
+  margin: 0.313rem 0 0.938rem 0;
   color: #000;
 }
-.benefitCardBody{
+.benefitCardBody {
   color: rgb(125, 125, 125);
   font-weight: 500;
 }
-.headerSpan{
+.headerSpan {
   display: block;
   width: fit-content;
 }
 
-.StatSubHeading{
+.StatSubHeading {
   font-family: 'Satoshi', sans-serif;
-  font-size: 2.5675rem;
-  line-height: 2.5rem;
+  font-size: clamp(2rem, 5vw, 2.5675rem);
+  line-height: clamp(2rem, 4vw, 2.5rem);
   font-weight: 500;
   width: 69%;
-/*   color: rgb(77, 77, 77); */
-  margin-top: 120px;
-  margin-bottom: 20px;
+  margin-top: 7.5rem;
+  margin-bottom: 1.25rem;
 }
 .word {
   transition: color 80ms ease-in;
@@ -129,206 +127,199 @@
 .word.active {
   color: #4D4D4D;
 }
-.StatGrid{
+.StatGrid {
   width: 90%;
   display: flex;
   justify-content: space-between;
-  gap:1fr;
+  gap: 1fr;
 }
-.StatpackDigit{
-  font-size: 7.905rem;
+.StatpackDigit {
+  font-size: clamp(4rem, 10vw, 7.905rem);
   font-weight: 500;
   margin: 0;
   padding: 0;
 }
-.Statpacktopic{
-  margin-top: -22px;
+.Statpacktopic {
+  margin-top: -1.375rem;
   padding: 0;
   color: #4D4D4D;
   font-weight: 500;
-  font-size:1.1rem;
+  font-size: clamp(1rem, 1.8vw, 1.1rem);
   font-family: "Albert Sans", sans-serif;
 }
 
-
-
-.competencies{
-  margin-top: 95px;
+.competencies {
+  margin-top: 5.938rem;
   display: flex;
   justify-content: space-between;
 }
-.competenciesLeft{
-  font-size: 1.9625rem;
+.competenciesLeft {
+  font-size: clamp(1.5rem, 4vw, 1.9625rem);
   font-weight: 500;
-  color: rgb(33,33,33);
+  color: rgb(33, 33, 33);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0.625rem;
 }
-.competenciesRight{
-  background:rgb(204,252,4);
+.competenciesRight {
+  background: rgb(204, 252, 4);
   width: 35%;
   border-radius: 1rem;
   padding: 2.5%;
 }
-.competenciesRightTitle{
+.competenciesRightTitle {
   display: flex;
   justify-content: space-between;
-  font-size: 2.75rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
   align-content: center;
   font-family: "Albert Sans", sans-serif;
-  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
 }
 .competenciesIcon {
- height: 27px;
- width: 27px;
+  height: 1.688rem;
+  width: 1.688rem;
 }
-.competenciesRightItems{
-  font-size: 1.125rem;
+.competenciesRightItems {
+  font-size: clamp(1rem, 2vw, 1.125rem);
   font-weight: 700;
-  color: rgb(33,33,33);
+  color: rgb(33, 33, 33);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0.625rem;
 }
 
-
-.approachContainer{
+.approachContainer {
   width: 100%;
-  background:#fafafa;
+  background: #fafafa;
   border-radius: 1.5rem;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: .5rem;
+  gap: 0.5rem;
   height: min-content;
-  margin-top: 40px;
-  padding: .5rem;
+  margin-top: 2.5rem;
+  padding: 0.5rem;
 }
-.approachPack{
+.approachPack {
   padding: 1.5rem;
   background-color: rgb(222, 222, 222);
   border-radius: 1.0625rem;
   transition: ease-in-out;
   transition-duration: 170ms;
 }
-.approachPack:hover{
+.approachPack:hover {
   background-color: rgb(240, 240, 240);
 }
-.approachPackIcon{
+.approachPackIcon {
   width: 2rem;
-  height: 40px;
+  height: 2.5rem;
   padding: 0;
   margin: 0;
-
 }
-.approachPackTitle{
-  font-weight:700;
-  font-size: 1.125rem;
-  margin: 5px 0 15px 0;
-  cursor: default;
-
-}
-.approachPackBody{
-/*   color: rgb(41, 41, 41); */
+.approachPackTitle {
+  font-weight: 700;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  margin: 0.313rem 0 0.938rem 0;
   cursor: default;
 }
-.gridDouble{
+.approachPackBody {
+  cursor: default;
+}
+.gridDouble {
   grid-column: span 2;
   background-color: rgb(71, 71, 71);
   color: rgb(255, 255, 255);
 }
-.gridDouble:hover{
+.gridDouble:hover {
   background-color: rgb(46, 46, 46);
 }
 
 
-.founderContainer{
+/*Founder Section*/
+.founderContainer {
   display: flex;
-/*   grid-template-columns: 1.3fr 1fr; */
-/*   display: grid;
-  grid-template-columns: 1.3fr 1fr; */
   gap: 8%;
   justify-content: space-between;
-  /* overflow: hidden; */
 }
-.founderContainer div{
+.founderContainer div {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  font-size: 1.3rem;
+  gap: 1.25rem;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
   font-weight: 500;
-  color: rgb(0, 0, 0, 0.6);
-  margin-top:20px ;
+  color: rgba(0, 0, 0, 0.6);
+  margin-top: 1.25rem;
 }
-.founderImage{
-  margin-top: -110px;
+.founderImage {
+  margin-top: -6.875rem;
 }
 
-.founderEducationContainer{
-  margin-top: 50px;
+.founderEducationContainer {
+  margin-top: 3.125rem;
 }
-.eduTitle{
-  font-size: 1.8rem;
-  margin: 10px 0 5px 0;
+
+/*Education Section*/
+.eduTitle {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  margin: 0.625rem 0 0.313rem 0;
 }
-.eduPack{
+.eduPack {
   width: 100%;
   display: grid;
   grid-template-columns: 2fr 2fr 1fr;
   gap: 0.5%;
-  height: 100px;
+  height: auto;
   border-bottom: solid 1.5px rgb(209, 208, 208);
-  margin-top: 10px;
+  margin-top: 0.625rem;
 }
-.eduPack div{
+.eduPack div {
   display: flex;
   flex-direction: column;
   align-self: center;
 }
-.eduDegree{
-  font-size: 1.3rem;
+.eduDegree {
+  font-size: clamp(0.9rem, 2.5vw, 1.3rem);
   font-weight: 500;
-  line-height: 21px;
+  line-height: 1.313rem;
 }
-.eduInstitution{
+.eduInstitution {
   color: #4D4D4D;
   font-weight: 600;
+  font-size: clamp(0.85rem, 2vw, 1rem);
   margin-inline-start: 0;
-  margin-top: 8px;
+  margin-top: 0.5rem;
 }
-.eduArea{
-  font-size: 1.1rem;
+.eduArea {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
   font-weight: 500;
   color: #4D4D4D;
 }
-.eduDate{
+.eduDate {
   display: flex;
   width: 100%;
   align-items: center;
   justify-content: center;
-  font-size: 1.3rem;
-  font-weight:700;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  font-weight: 700;
   color: #4D4D4D;
 }
 
-/*Partners*/
-.subHeading2{
-  margin-top: -10px;
-  font-size: 1.125rem;
+/*Partner Section*/
+.subHeading2 {
+  margin-top: -0.625rem;
+  font-size: clamp(1rem, 2vw, 1.125rem);
   color: rgb(110, 110, 110);
   font-weight: 500;
   line-height: 1.3em;
-
 }
-.partnersPack{
+.partnersPack {
   display: flex;
   object-fit: cover;
   width: auto;
   gap: 10%;
   padding: 1%;
-  border: dashed 2px  rgb(201, 201, 201);
+  border: dashed 2px rgb(201, 201, 201);
   border-radius: 1rem;
-  margin-top: 30px;
+  margin-top: 1.875rem;
   background: rgb(223, 218, 218);
 }
 .tooltipContainer {
@@ -344,7 +335,7 @@
   text-align: center;
   padding: 5px 10px;
   position: absolute;
-  bottom: -50%; /* Position above the element */
+  bottom: -50%;
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
@@ -355,4 +346,202 @@
 .tooltipContainer:hover .tooltipText {
   visibility: visible;
   opacity: 1;
+}
+
+@media (max-width: 768px) {
+
+  .benefitsPack {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 7%;
+    column-gap: 3%;
+    height: auto;
+  }
+  .benefitIcon {
+    width: 1.65rem;
+    height: 2.15rem;
+  }
+  .benefitCardTitle {
+    font-weight: 700;
+    font-size: clamp(1rem, 1.8vw, 1.32rem);
+    margin: 0.313rem 0 0.938rem 0;
+    color: #000;
+  }
+  .benefitCardBody {
+    color: rgb(125, 125, 125);
+    font-weight: 500;
+  }
+  .headerSpan {
+    display: block;
+    width: fit-content;
+  }
+
+  .StatSubHeading {
+    font-size: clamp(2rem, 5vw, 2.5675rem);
+    line-height: clamp(2rem, 4vw, 2.5rem);
+    width: auto;
+
+  }
+  .StatpackDigit {
+    font-size: clamp(1.75rem, 10vw, 3.905rem);
+  }
+  .Statpacktopic {
+    margin-top: -0.5rem;
+    font-size: clamp(0.7rem, 1.8vw, 0.9rem);
+  }
+
+/*Competences*/
+  .competencies {
+  margin-top: 4.5rem;
+  }
+  .competenciesLeft {
+  font-size: clamp(0.85rem, 4vw, 1.3625rem);
+  }
+
+  .competenciesRightTitle {
+  font-size: clamp(1.8rem, 5vw, 2.55rem);
+  margin-bottom: 0.85rem;
+  }
+  .competenciesIcon {
+  height: 1.288rem;
+  width: 1.288rem;
+  }
+  .competenciesRightItems {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  }
+  /*process*/
+  .approachContainer {
+  grid-template-columns: 1fr 1fr ;
+  }
+  .approachPack {
+  padding: 0.75rem;
+  }
+  .approachPackIcon {
+  width: 1.7rem;
+  height: 2.2rem;
+  }
+  .approachPackTitle {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  margin: 0.313rem 0 0.538rem 0;
+  }
+  .approachPackBody {
+  font-size: clamp(0.7rem, 2vw, 1rem);
+  }
+  /*Founder*/
+  .founderContainer {
+    gap: 3%;
+  }
+  .founderContainer div {
+    width: 150%;
+    gap: 0.75rem;
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    margin-top: 1rem;
+  }
+  .founderImage {
+    width: 57%;
+    height: auto;
+    margin-top: -4.5rem;
+  }
+  .eduPack {
+    grid-template-columns: 2fr 2fr 0.7fr;
+    gap: 3%;
+    height: auto;
+  }
+  .eduPack div {
+    width: auto;
+  }
+  .eduDegree {
+    font-size: clamp(0.9rem, 2.5vw, 1.3rem);
+    line-height: 1.1rem;
+  }
+  .eduInstitution {
+    font-size: clamp(0.85rem, 2vw, 1rem);
+  }
+  .eduArea {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+  }
+  .eduDate {
+    width: 70%;
+    align-items: center;
+    justify-content: right;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+  }
+  
+
+  /*Partner Section*/
+.subHeading2 {
+  margin-top: -0.625rem;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: rgb(110, 110, 110);
+  font-weight: 500;
+  line-height: 1.3em;
+}
+.partnersPack {
+  display: flex;
+  object-fit: cover;
+  width: auto;
+  gap: 10%;
+  padding: 1%;
+  border: dashed 2px rgb(201, 201, 201);
+  border-radius: 1rem;
+  margin-top: 1.875rem;
+  background: rgb(223, 218, 218);
+}
+.tooltipContainer {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+}
+.tooltipContainer img{
+  width: 85%;
+  height: auto;
+}
+.tooltipContainer:last-child img{
+  width: 120%;
+  height: auto;
+}
+
+.tooltipText {
+  visibility: hidden;
+  background-color: white;
+  border-radius: 2rem;
+  text-align: center;
+  padding: 5px 10px;
+  position: absolute;
+  bottom: -50%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.tooltipContainer:hover .tooltipText {
+  visibility: visible;
+  opacity: 1;
+}
+}
+
+@media (max-width: 576px) {
+  .competenciesLeft {
+    font-size: clamp(1rem, 1vw, 1.25rem);
+    }
+  
+  .competenciesRightItems {
+    font-size: clamp(0.751rem, 1vw, 1rem);
+    }
+
+      /*Founder*/
+  .founderContainer {
+    gap: 3%;
+  }
+  .founderContainer div {
+    width: 100%;
+    gap: 0.75rem;
+  }
+  .founderImage {
+   display: none;
+  }
 }

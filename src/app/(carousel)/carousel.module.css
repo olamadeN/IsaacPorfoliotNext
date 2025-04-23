@@ -1,11 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Variable.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.carouselMainContainer {
+  margin-top: 6.25rem;
+}
+
 .carouselContainer {
   max-width: 100%;
   margin: auto;
   padding: 20px;
   width: 100%;
-  overflow: hidden; 
+  overflow: hidden;
 }
-.carouselContainer::-webkit-scrollbar{
+.carouselContainer::-webkit-scrollbar {
   width: 0;
   display: none;
 }
@@ -15,16 +27,12 @@
   overflow: hidden;
 }
 
-.slide::selection {
-  color: none;
-}
-
 .slide img {
   width: 100%;
   border-radius: 10px;
   object-fit: cover;
   height: 351px;
-  aspect-ratio: 16px/9px;
+  aspect-ratio: 16/9;
   border: solid 5px #ccc9c9;
 }
 
@@ -38,7 +46,7 @@
   opacity: 0;
   transition: opacity 0.5s ease-in-out;
   pointer-events: none;
-  border-radius: 10px; 
+  border-radius: 10px;
 }
 
 .slide:hover .workOverlay {
@@ -48,41 +56,77 @@
 
 .overlayTxt {
   display: flex;
+  flex-direction: column;
   position: absolute;
-  bottom: 50px;
-  left: 9%;
+  bottom: 20px;
+  left: 6%;
   color: #ffffff;
-  justify-content: space-between;
-  align-items: center;
+  justify-content: center;
+  align-items: flex-start;
+  padding-right: 10%;
 }
 
 .overlayTxt .overlayBtn {
-  font-size: 70%;
+  font-size: 0.8rem;
   font-weight: 400;
   border: solid 1px #ffffff;
-  border-top-left-radius: 1rem;
-  border-top-right-radius: 1rem;
-  border-bottom-right-radius: 1rem;
-  width: 30%;
-  height: fit-content;
-  padding: 2.8% 1.2%;
+  border-radius: 1rem;
+  width: auto;
+  padding: 6px 10px;
   cursor: pointer;
+  margin-top: 10px;
 }
+
 .overlayTxt div p:first-child {
-  font-size: 130%;
+  font-size: 1.2rem;
   font-weight: 700;
-  line-height: 22px;
+  line-height: 1.4;
   text-align: left;
-  width: fit-content;
   margin: 0;
   cursor: pointer;
 }
 
 .overlayTxt div p:last-child {
-  font-size: 98%;
+  font-size: 0.95rem;
   font-weight: 500;
-  line-height: 32px;
+  line-height: 1.6;
   text-align: left;
-  width: 72%;
+  margin-top: 5px;
+  max-width: 90%;
   cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .slide img {
+    height: 240px;
+  }
+
+  .workOverlay {
+    bottom: 5%;
+    left: 3%;
+    height: 60%;
+    width: 94%;
+  }
+
+  .overlayTxt {
+    bottom: 15px;
+    left: 6%;
+    padding-right: 6%;
+  }
+
+  .overlayTxt div p:first-child {
+    font-size: 1rem;
+  }
+
+  .overlayTxt div p:last-child {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    max-width: 100%;
+  }
+
+  .overlayTxt .overlayBtn {
+    font-size: 0.75rem;
+    padding: 5px 8px;
+    margin-top: 8px;
+  }
 }

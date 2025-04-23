@@ -25,7 +25,7 @@
     transform: translateX(0px) ;
 }
 .marqueeText{
-    font-size: 80px;
+    font-size: clamp(3rem, 7.5vw, 5rem);
     font-weight: 400;
     color: black;
     white-space: nowrap;
@@ -34,12 +34,12 @@
 }
 
 .contactDetails{
-    font-size: 1.625rem;
+    font-size: clamp(1rem, 2.5vw, 1.625rem);
     font-weight: 600;
     display:flex;
+    justify-content: center;
     gap: 5%;
-    width: 45%;
-   /*  border: solid 1px black; */
+    width: 100%;
 }
 .contactDetails a{
     text-decoration: underline;
@@ -51,4 +51,11 @@
 .copyRight p :last-child{
     font-weight: 600;
     font-style: normal;
+}
+
+
+
+@media (max-width: 576px) {
+
+
 }

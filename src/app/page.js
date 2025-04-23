@@ -64,7 +64,6 @@ export default function Home() {
     <div>
       <header className={styles.container}>
         <p className={styles.logo}>Isaac Kayode</p>
-
         <motion.h1 
           className={styles.h1}
           initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }} // Start fully hidden
@@ -78,12 +77,14 @@ export default function Home() {
         <h2 
           className={styles.h2}
         >
-          We design websites and apps that shape the future of your business.
+          I believe great design is more than aesthetics; it’s about purpose, usability, and impact. Over the years, I’ve collaborated with diverse teams and industries, shaping intuitive solutions for businesses and their users. My approach blends creativity with strategy, ensuring every design decision drives real-world results.
         </h2>
         <br/>
         <div className={styles.button}> I design solutions that drive business growth</div>
       </header>
+
       <main>
+        {/* CAROUSEL SECTION */}
         <motion.div 
           className={styles.carouselMainContainer}
           initial={{ x: "100%", opacity: 0 }} 
@@ -93,6 +94,7 @@ export default function Home() {
         >
           <Carousel />
         </motion.div>
+        {/* BENEFITS SECTION */}
         <motion.div 
           className={`${styles.container} ${styles.containerPack}`}
           ref={ref}
@@ -124,7 +126,7 @@ export default function Home() {
             </div>
           </div>
         </motion.div>
-
+        {/* STATS SECTION */}
         <div className={styles.container}>
           <div className={styles.StatSubHeading}>
             {text.map((word, index) => (
@@ -154,7 +156,7 @@ export default function Home() {
             </div>
           </div>
         </div> 
-
+        {/* COMPETENCES SECTION */}
         <div className={styles.container}>
           <div className={styles.competencies}>
             <div className={styles.competenciesLeft}>
@@ -186,7 +188,7 @@ export default function Home() {
             
           </div>          
         </div>
-
+        {/* PROCESS SECTION */}
         <motion.div 
           className={`${styles.container} ${styles.containerPack}`}
           ref={ref}
@@ -223,7 +225,7 @@ export default function Home() {
             </div>
           </div>
         </motion.div>
-
+        {/* FOUNDER SECTION */}
         <motion.div 
           className={`${styles.container} ${styles.containerPack}`}
           ref={ref}
@@ -294,14 +296,13 @@ export default function Home() {
             </div>
           </motion.div>          
         </motion.div>
-
-
             <br />
+        {/* WORK EXPERIENCE */}
         <div className={styles.container}>
           <h3 className={styles.subHeading}>Work Experience</h3>
             <ExpTimeline />
         </div>
-        
+        {/* PARTNERS SECTION */}      
         <div className={styles.container}>
           <h3 className={styles.subHeading}>Partners</h3>
           <p className={styles.subHeading2}>We’re honored to partner with innovative brands and creatives that trust in our design expertise.</p>
@@ -313,11 +314,7 @@ export default function Home() {
             <div class={styles.tooltipContainer}>
                <Image src='/images/partner/2.png' width={50} height={50} alt="partner" />
               <span class={styles.tooltipText}>Federal University of Technology, Akure</span>
-            </div>             
-{/*             <div class={styles.tooltipContainer}>
-              <Image src='/images/partner/3.png' width={120} height={50} alt="partner" />
-              <span class={styles.tooltipText}>Tunda Secure</span>
-            </div>      */}        
+            </div>                   
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/4.png' width={50} height={50} alt="partner" />
               <span class={styles.tooltipText}>Arise Contractors Group</span>
@@ -326,14 +323,6 @@ export default function Home() {
               <Image src='/images/partner/5.png' width={100} height={50} alt="partner" />
               <span class={styles.tooltipText}>Nester Verify</span>
             </div> 
-{/*             <div class={styles.tooltipContainer}>
-              <Image src='/images/partner/6.png'  width={50} height={50} alt="partner" />
-              <span class={styles.tooltipText}>Wesley University</span>
-            </div> 
-            <div class={styles.tooltipContainer}>
-              <Image src='/images/partner/7.png' width={50} height={50} alt="partner" />
-              <span class={styles.tooltipText}>Wesley University</span>
-            </div>  */}
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/8.png' width={50} height={50} alt="partner" />
               <span class={styles.tooltipText}>UsenVoice Tv</span>
@@ -341,18 +330,9 @@ export default function Home() {
             <div class={styles.tooltipContainer}>
               <Image src='/images/partner/9.png' width={70} height={50} alt="partner" />
               <span class={styles.tooltipText}>GMTDevs</span>
-            </div> 
-            
-            
-            
-            
-            
-           
-            
+            </div>        
           </div>
         </div>
-        
-
       </main>
     </div>
   );
