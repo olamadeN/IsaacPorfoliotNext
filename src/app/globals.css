@@ -42,3 +42,25 @@ a {
 p {
   cursor: default;
 }
+
+
+@media (max-width: 480px) {
+  .slick-track{
+    width: max-content;
+  }
+  .slick-slide{
+    width: 165px !important;
+    height: 90px !important;
+  } 
+
+/*   .carousel-module__fdXfRa__slide{
+    width: 1050px !important;
+  } */
+/*   .slide {
+    width: 150%;
+  }
+  .slide img {
+    height: 160px;
+    width: 150%;
+  } */
+}

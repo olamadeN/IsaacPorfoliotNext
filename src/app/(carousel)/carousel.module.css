@@ -32,8 +32,8 @@
   border-radius: 10px;
   object-fit: cover;
   height: 351px;
-  aspect-ratio: 16/9;
-  border: solid 5px #ccc9c9;
+  aspect-ratio: 4/3 !important;
+/*   border: solid 5px #ccc9c9; */
 }
 
 .workOverlay {
@@ -132,9 +132,11 @@
 }
 
 @media (max-width: 480px) {
+
   .slide img {
-    height: 160px;
-  }
+    height: 160px !important;
+    object-fit: cover;
+  } 
   .overlayTxt div p:first-child {
     font-size: 0.90rem;
   }

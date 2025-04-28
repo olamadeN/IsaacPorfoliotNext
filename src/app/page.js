@@ -71,7 +71,7 @@ export default function Home() {
           transition={{ duration: 2, ease: "easeInOut" }} // Slow smooth transition
           viewport={{ once: true }}
         >
-          <span>Intuitive digital design</span>
+          <span>I design solutions </span>
           <span>that drive business growth</span>
         </motion.h1>
         <h2 
@@ -80,7 +80,7 @@ export default function Home() {
           I believe great design is more than aesthetics; it’s about purpose, usability, and impact. Over the years, I’ve collaborated with diverse teams and industries, shaping intuitive solutions for businesses and their users. My approach blends creativity with strategy, ensuring every design decision drives real-world results.
         </h2>
         <br/>
-        <div className={styles.button}> I design solutions that drive business growth</div>
+        <div className={styles.button}> Let's Talk</div>
       </header>
 
       <main>
