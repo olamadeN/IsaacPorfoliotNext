@@ -5,13 +5,6 @@ import styles from './footer.module.css';
 import Marquee from "react-fast-marquee";
 
 const Footer = () => {
-/*     const [marqueeKey, setMarqueeKey] = useState(0);
-
-    // Restart animation on component update to prevent flickering
-    useEffect(() => {
-        setMarqueeKey((prev) => prev + 1);
-    }, []);
- */
     return (
         <div className={styles.footer}>
             <Marquee className={styles.marqueeText} gradient={false} speed={50}>
