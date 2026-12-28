@@ -12,7 +12,6 @@ import { BsAsterisk } from "react-icons/bs";
 import { HiMiniSquares2X2 } from "react-icons/hi2";
 import { FaBehance } from "react-icons/fa";
 import { HiDownload } from "react-icons/hi";
-/* import { FaPersonDigging } from "react-icons/fa6"; */
 import { PiMicroscopeBold } from "react-icons/pi";
 import { RiListIndefinite } from "react-icons/ri";
 import { LuRefreshCcwDot } from "react-icons/lu";
